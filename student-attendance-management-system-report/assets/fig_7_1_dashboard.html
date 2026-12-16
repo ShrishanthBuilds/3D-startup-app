@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+  body { background: #fff; display: flex; justify-content: center; padding: 12px; }
+  .win { width: 880px; border: 1.5px solid #94a3b8; border-radius: 6px; overflow: hidden; box-shadow: 0 4px 14px rgba(0,0,0,0.08); }
+  .titlebar { background: #f1f5f9; padding: 6px 12px; font-size: 12px; color: #334155; display: flex; justify-content: space-between; border-bottom: 1px solid #cbd5e1; }
+  .body { display: flex; background: #f8fafc; }
+  .sidebar { width: 195px; background: #0f294a; color: #e2e8f0; padding: 14px 10px; display: flex; flex-direction: column; gap: 6px; }
+  .brand { text-align: center; padding-bottom: 12px; border-bottom: 1px solid #1e3a5f; margin-bottom: 6px; }
+  .brand-icon { font-size: 28px; color: #60a5fa; margin-bottom: 4px; }
+  .brand-name { font-size: 13px; font-weight: 700; color: #fff; line-height: 1.3; }
+  .nav-item { padding: 8px 10px; border-radius: 5px; font-size: 12px; display: flex; align-items: center; gap: 8px; }
+  .nav-active { background: #1d4ed8; color: #fff; font-weight: 600; }
+  .main { flex: 1; padding: 14px 18px; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+  .topbar h2 { font-size: 17px; color: #0f172a; }
+  .admin-pill { background: #e0f2fe; color: #0369a1; padding: 4px 10px; border-radius: 14px; font-size: 12px; font-weight: 600; }
+  .cards { display: flex; gap: 12px; margin-bottom: 14px; }
+  .card { flex: 1; background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px 14px; display: flex; align-items: center; gap: 12px; }
+  .c-icon { width: 38px; height: 38px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 18px; font-weight: 700; }
+  .c1 { background: #2563eb; } .c2 { background: #16a34a; } .c3 { background: #9333ea; }
+  .c-lbl { font-size: 11.5px; color: #64748b; }
+  .c-val { font-size: 20px; font-weight: 700; color: #0f172a; }
+  .table-box { background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; overflow: hidden; margin-bottom: 14px; }
+  .table-hdr { background: #eff6ff; padding: 8px 12px; font-size: 13px; font-weight: 700; color: #1e3a8a; border-bottom: 1px solid #cbd5e1; }
+  table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  th { background: #f1f5f9; text-align: left; padding: 7px 10px; color: #334155; border-bottom: 1px solid #cbd5e1; }
+  td { padding: 7px 10px; border-bottom: 1px solid #e2e8f0; color: #1e293b; }
+  .actions { display: flex; gap: 10px; justify-content: center; }
+  .btn { padding: 7px 16px; border-radius: 5px; font-size: 12px; font-weight: 600; color: #fff; }
+  .b-add { background: #1d4ed8; } .b-mark { background: #16a34a; } .b-view { background: #0284c7; }
+  .b-search { background: #4338ca; } .b-upd { background: #b45309; } .b-rep { background: #0f766e; }
+</style></head>
+<body>
+<div class="win">
+  <div class="titlebar"><span>&#128203; Student Attendance Management System</span><span>&minus; &square; &times;</span></div>
+  <div class="body">
+    <div class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">&#128203;</div>
+        <div class="brand-name">Student Attendance<br>Management</div>
+      </div>
+      <div class="nav-item nav-active">&#127968; Dashboard</div>
+      <div class="nav-item">&#10133; Add Student</div>
+      <div class="nav-item">&#9989; Mark Attendance</div>
+      <div class="nav-item">&#128196; View Records</div>
+      <div class="nav-item">&#128269; Search Student</div>
+      <div class="nav-item">&#9998; Update Attendance</div>
+      <div class="nav-item">&#128202; Attendance Report</div>
+      <div class="nav-item" style="margin-top:auto;">&#128682; Logout</div>
+    </div>
+    <div class="main">
+      <div class="topbar">
+        <h2>Student Attendance Management Dashboard</h2>
+        <div class="admin-pill">&#128100; Faculty &blacktriangledown;</div>
+      </div>
+      <div class="cards">
+        <div class="card"><div class="c-icon c1">&#128101;</div><div><div class="c-lbl">Total Students</div><div class="c-val">5</div></div></div>
+        <div class="card"><div class="c-icon c2">&#10004;</div><div><div class="c-lbl">Avg. Attendance</div><div class="c-val">91%</div></div></div>
+        <div class="card"><div class="c-icon c3">&#128218;</div><div><div class="c-lbl">Classes Held</div><div class="c-val">40</div></div></div>
+      </div>
+      <div class="table-box">
+        <div class="table-hdr">&#128203; Student Attendance Records</div>
+        <table>
+          <thead><tr><th>USN</th><th>Name</th><th>Subject</th><th>Attended</th><th>Percentage</th></tr></thead>
+          <tbody>
+            <tr><td>1VJ25AI033</td><td>Rajesh G</td><td>Java &amp; OOP</td><td>38 / 40</td><td>95.0%</td></tr>
+            <tr><td>1VJ25AI030</td><td>R Lokith</td><td>Java &amp; OOP</td><td>36 / 40</td><td>90.0%</td></tr>
+            <tr><td>1VJ25AI005</td><td>D R Tejas</td><td>Java &amp; OOP</td><td>37 / 40</td><td>92.5%</td></tr>
+            <tr><td>1VJ25AI013</td><td>Mahesh B</td><td>Java &amp; OOP</td><td>35 / 40</td><td>87.5%</td></tr>
+            <tr><td>1VJ25AI024</td><td>Nikshith MD</td><td>Java &amp; OOP</td><td>36 / 40</td><td>90.0%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="actions">
+        <div class="btn b-add">+ Add</div>
+        <div class="btn b-mark">&#10004; Mark</div>
+        <div class="btn b-view">&#128065; View</div>
+        <div class="btn b-search">&#128269; Search</div>
+        <div class="btn b-upd">&#9998; Update</div>
+        <div class="btn b-rep">&#128202; Report</div>
+      </div>
+    </div>
+  </div>
+</div>
+</body></html>
