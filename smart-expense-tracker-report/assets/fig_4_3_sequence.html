@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+  body { background: #fff; display: flex; justify-content: center; padding: 10px; }
+</style></head>
+<body>
+<svg width="860" height="470" viewBox="0 0 860 470" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <rect x="150" y="8" width="560" height="34" rx="7" fill="#ddd6fe" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="430" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#1e1b4b">Sequence Diagram &ndash; Smart Expense Tracker</text>
+
+  <g font-size="12" font-weight="700" text-anchor="middle" fill="#0f172a">
+    <rect x="25" y="55" width="110" height="38" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="80" y="79">User</text>
+    <line x1="80" y1="93" x2="80" y2="455" stroke="#64748b" stroke-dasharray="5,4" stroke-width="1.5"/>
+    <rect x="74" y="108" width="12" height="320" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1"/>
+
+    <rect x="190" y="55" width="130" height="38" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="255" y="72">User Interface</text><text x="255" y="86" font-size="10.5" font-weight="500">(Web/App)</text>
+    <line x1="255" y1="93" x2="255" y2="455" stroke="#64748b" stroke-dasharray="5,4" stroke-width="1.5"/>
+    <rect x="249" y="122" width="12" height="295" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1"/>
+
+    <rect x="375" y="55" width="130" height="38" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="440" y="72">Business Logic</text><text x="440" y="86" font-size="10.5" font-weight="500">(Java Classes)</text>
+    <line x1="440" y1="93" x2="440" y2="455" stroke="#64748b" stroke-dasharray="5,4" stroke-width="1.5"/>
+    <rect x="434" y="138" width="12" height="265" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1"/>
+
+    <rect x="560" y="55" width="120" height="38" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="620" y="72">Database</text><text x="620" y="86" font-size="10.5" font-weight="500">(MySQL)</text>
+    <line x1="620" y1="93" x2="620" y2="455" stroke="#64748b" stroke-dasharray="5,4" stroke-width="1.5"/>
+    <rect x="614" y="152" width="12" height="238" fill="#e9d5ff" stroke="#7e22ce" stroke-width="1"/>
+
+    <rect x="735" y="55" width="100" height="38" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="785" y="79">Response</text>
+    <line x1="785" y1="93" x2="785" y2="455" stroke="#64748b" stroke-dasharray="5,4" stroke-width="1.5"/>
+  </g>
+
+  <g font-size="11" fill="#0f172a">
+    <line x1="86" y1="125" x2="246" y2="125" stroke="#1e293b" stroke-width="1.4" marker-end="url(#arr)"/>
+    <text x="166" y="119" text-anchor="middle">1. Login (username, password)</text>
+
+    <line x1="261" y1="145" x2="431" y2="145" stroke="#1e293b" stroke-width="1.4" marker-end="url(#arr)"/>
+    <text x="346" y="139" text-anchor="middle">2. Validate Credentials()</text>
+
+    <line x1="446" y1="165" x2="611" y2="165" stroke="#1e293b" stroke-width="1.4" marker-end="url(#arr)"/>
+    <text x="528" y="159" text-anchor="middle">3. Check in Database()</text>
+
+    <line x1="611" y1="190" x2="446" y2="190" stroke="#1e293b" stroke-dasharray="4,3" stroke-width="1.4" marker-end="url(#arr)"/>
+    <text x="528" y="184" text-anchor="middle">4. Login Status</text>
+
+    <line x1="431" y1="215" x2="261" y2="215" stroke="#1e293b" stroke-dasharray="4,3" stroke-width="1.4" marker-end="url(#arr)"/>
+    <text x="346" y="209" text-anchor="middle">5. Show Dashboard</text>
+
+    <line x1="86" y1="248" x2="246" y2="248" stroke="#1e293b" stroke-width="1.4" marker-end="url(#arr)"/>
+    <text x="166" y="236" text-anchor="middle">6. Select Operation</text>
+    <text x="166" y="246" text-anchor="middle" font-size="10">(Add / View / Filter / Update / Delete)</text>
+
+    <line x1="261" y1="272" x2="431" y2="272" stroke="#1e293b" stroke-width="1.4" marker-end="url(#arr)"/>
+    <text x="346" y="266" text-anchor="middle">7. Compute Totals &amp; Budget()</text>
+
+    <line x1="446" y1="296" x2="611" y2="296" stroke="#1e293b" stroke-width="1.4" marker-end="url(#arr)"/>
+    <text x="528" y="290" text-anchor="middle">8. Save / Fetch Expenses()</text>
+
+    <line x1="611" y1="322" x2="446" y2="322" stroke="#1e293b" stroke-dasharray="4,3" stroke-width="1.4" marker-end="url(#arr)"/>
+    <text x="528" y="316" text-anchor="middle">9. Updated Summary</text>
+
+    <line x1="431" y1="348" x2="261" y2="348" stroke="#1e293b" stroke-dasharray="4,3" stroke-width="1.4" marker-end="url(#arr)"/>
+    <text x="346" y="342" text-anchor="middle">10. Display Expense Report</text>
+
+    <line x1="86" y1="376" x2="246" y2="376" stroke="#1e293b" stroke-width="1.4" marker-end="url(#arr)"/>
+    <text x="166" y="370" text-anchor="middle">11. Logout</text>
+
+    <line x1="261" y1="394" x2="431" y2="394" stroke="#1e293b" stroke-width="1.4" marker-end="url(#arr)"/>
+    <text x="346" y="388" text-anchor="middle">12. End Session()</text>
+
+    <line x1="446" y1="412" x2="611" y2="412" stroke="#1e293b" stroke-width="1.4" marker-end="url(#arr)"/>
+    <text x="528" y="406" text-anchor="middle">13. Close Connection()</text>
+
+    <line x1="246" y1="432" x2="86" y2="432" stroke="#1e293b" stroke-dasharray="4,3" stroke-width="1.4" marker-end="url(#arr)"/>
+    <text x="166" y="426" text-anchor="middle">14. Goodbye Message</text>
+  </g>
+</svg>
+</body></html>
