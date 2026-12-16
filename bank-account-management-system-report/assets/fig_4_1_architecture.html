@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+  body { background: #fff; display: flex; justify-content: center; align-items: flex-start; padding: 12px; }
+  .wrapper { width: 920px; border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 14px 18px 16px; background: #f8fafc; }
+  .banner { background: #1e3a5f; color: #fff; text-align: center; font-weight: 700; font-size: 19px; padding: 9px 18px; border-radius: 7px; margin: 0 auto 14px; width: 78%; letter-spacing: 0.3px; }
+  .grid { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .actor { width: 130px; text-align: center; background: #e0f2fe; border: 1.5px solid #7dd3fc; border-radius: 8px; padding: 12px 8px; }
+  .actor-icon { width: 52px; height: 52px; margin: 0 auto 6px; background: #0284c7; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 24px; font-weight: bold; }
+  .actor-title { font-size: 13px; font-weight: 700; color: #0f172a; }
+  .arrows { width: 85px; display: flex; flex-direction: column; gap: 18px; align-items: center; font-size: 11px; font-weight: 600; color: #334155; }
+  .arrow-row { text-align: center; width: 100%; }
+  .center-box { flex: 1; border: 2px solid #94a3b8; border-radius: 10px; background: #fff; padding: 10px 12px; }
+  .center-title { text-align: center; font-size: 16px; font-weight: 700; color: #1e293b; margin-bottom: 8px; }
+  .layer { border-radius: 8px; padding: 10px 12px; margin-bottom: 10px; border: 1.5px solid; }
+  .layer-pres { background: #eff6ff; border-color: #93c5fd; }
+  .layer-biz { background: #ecfdf5; border-color: #6ee7b7; }
+  .layer-data { background: #fff7ed; border-color: #fdba74; margin-bottom: 4px; }
+  .layer-hdr { text-align: center; font-size: 13px; font-weight: 700; color: #1e293b; margin-bottom: 6px; }
+  .layer-hdr span { font-weight: 500; font-size: 11.5px; color: #475569; }
+  .pres-cards { display: flex; justify-content: space-around; gap: 8px; }
+  .mini-card { background: #fff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 6px 10px; text-align: center; font-size: 11px; color: #1e293b; flex: 1; }
+  .mini-card b { display: block; font-size: 11.5px; color: #1d4ed8; margin-bottom: 2px; }
+  .biz-list, .data-list { font-size: 11.5px; color: #1e293b; line-height: 1.45; padding-left: 16px; }
+  .db-box { width: 145px; text-align: center; background: #f3e8ff; border: 1.5px solid #c084fc; border-radius: 8px; padding: 12px 8px; }
+  .db-cyl { width: 52px; height: 46px; margin: 0 auto 6px; background: #7e22ce; border-radius: 8px; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; }
+  .db-title { font-size: 13px; font-weight: 700; color: #3b0764; }
+  .db-sub { font-size: 10.5px; color: #475569; margin-top: 6px; }
+  .overview { margin-top: 10px; border: 1.5px dashed #64748b; border-radius: 7px; background: #f1f5f9; padding: 7px 12px; text-align: center; font-size: 11px; color: #334155; }
+  .overview b { display: block; color: #0f172a; font-size: 12px; margin-bottom: 2px; }
+</style></head>
+<body>
+<div class="wrapper">
+  <div class="banner">Architectural Design &ndash; Bank Account Management System</div>
+  <div class="grid">
+    <div class="actor">
+      <div class="actor-icon">&#128100;</div>
+      <div class="actor-title">Bank Staff<br>(Admin)</div>
+    </div>
+    <div class="arrows">
+      <div class="arrow-row">Request &rarr;</div>
+      <div class="arrow-row">&larr; Response</div>
+    </div>
+    <div class="center-box">
+      <div class="center-title">Bank Account Management System</div>
+      <div class="layer layer-pres">
+        <div class="layer-hdr">Presentation Layer (UI Layer)<br><span>(User Interface)</span></div>
+        <div class="pres-cards">
+          <div class="mini-card"><b>GUI</b>(Java Swing / Web Interface)</div>
+          <div class="mini-card"><b>HTML, CSS,</b>JavaScript</div>
+          <div class="mini-card"><b>User</b>Interaction</div>
+        </div>
+      </div>
+      <div class="layer layer-biz">
+        <div class="layer-hdr">Business Logic Layer<br><span>(Application Logic)</span></div>
+        <ul class="biz-list">
+          <li>Classes and Objects (BankAccount &amp; Transaction)</li>
+          <li>Methods, Constructors &amp; Balance Validation</li>
+          <li>Operations (Create, Deposit, Withdraw, View, Search, Close)</li>
+        </ul>
+      </div>
+      <div class="layer layer-data">
+        <div class="layer-hdr">Data Access Layer<br><span>(Database Connectivity)</span></div>
+        <ul class="data-list">
+          <li>JDBC / MySQL Connector</li>
+          <li>Account &amp; Ledger Persistence</li>
+        </ul>
+      </div>
+    </div>
+    <div class="arrows">
+      <div class="arrow-row">&harr; SQL</div>
+    </div>
+    <div class="db-box">
+      <div class="db-cyl">MySQL</div>
+      <div class="db-title">Database<br>(MySQL)</div>
+      <div class="db-sub">Store &amp; Retrieve Account &amp; Transaction Records</div>
+    </div>
+  </div>
+  <div class="overview">
+    <b>Architecture Overview</b>
+    The Bank Account Management System follows a 3-tier architecture: Presentation Layer, Business Logic Layer, and Data Access Layer, ensuring a modular, secure, and reliable design.
+  </div>
+</div>
+</body></html>
