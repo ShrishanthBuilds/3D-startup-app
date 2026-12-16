@@ -21,7 +21,7 @@ br.OUT_DOCX = os.path.join(BASE_DIR, "Smart_Expense_Tracker_Report.docx")
 br.OUT_PDF = os.path.join(BASE_DIR, "Smart_Expense_Tracker_Report.pdf")
 
 br.MEMBERS = [
-    ("Abhishek", "1VJ25AI001"),
+    ("Rajesh G", "1VJ25AI033"),
     ("Ajay MG", "1VJ25AI002"),
     ("Shivanand", "1VJ25AI035"),
 ]
